@@ -11,6 +11,7 @@ Goal: keep the current theme and make the site better looking and more memorable
 6. **Project detail pages:** add much more detail about each project.
 7. **Skills page:** better design and interaction.
 8. **Contact page:** make it more striking.
+- **Project map:** design a phone-friendly graph that looks as good as the original desktop one.
 
 ## Keep
 - Existing colors and theme
