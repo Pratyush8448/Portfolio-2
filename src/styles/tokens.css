@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #1C1C1E; --surface: #262628; --text: #F5F1EA; --muted: #A8A29A;
+  --brown: #C49A75; --accent: #F08A3C; --on-accent: #1C1C1E; --hairline: #3A3A3C;
+}
+:root[data-theme="light"] {
+  --bg: #F5F1EA; --surface: #ECE6DC; --text: #1C1C1E; --muted: #5F5A52;
+  --brown: #7A4E30; --accent: #A8480F; --on-accent: #F5F1EA; --hairline: #D9D2C5;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-brown: var(--brown);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-hairline: var(--hairline);
+  --font-sans: "Inter Variable", sans-serif;
+  --font-mono: "JetBrains Mono Variable", monospace;
+}
+
+body { background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.6; }
