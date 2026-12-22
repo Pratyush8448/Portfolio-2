@@ -40,17 +40,20 @@ export default function EmbeddingMap() {
     return () => { resize.disconnect(); theme.disconnect() }
   }, [])
 
-  return (
-    <div className="relative h-[560px] rounded-2xl border border-hairline bg-surface">
+    return (
+    <div className="relative h-[380px] rounded-2xl border border-hairline bg-surface md:h-[560px]">
       <canvas ref={canvasRef} aria-hidden="true" className="absolute inset-0 h-full w-full" />
       {projects.map((p, i) => (
-        <Link key={p.slug} to={`/projects/${p.slug}`}
+        <Link key={p.slug} to={`/projects/${p.slug}`} aria-label={p.title}
           style={{ left: `${points[i].x}%`, top: `${points[i].y}%` }}
-          className="group absolute flex w-36 -translate-x-1/2 -translate-y-1.5 flex-col items-center gap-2 text-center">
-          <span className="h-3 w-3 rounded-full bg-brown group-hover:bg-accent group-focus-visible:bg-accent" />
-          <span className="font-mono text-xs text-muted group-hover:text-text">{p.title}</span>
+          className="group absolute flex w-8 -translate-x-1/2 -translate-y-3 flex-col items-center gap-2 text-center md:w-36">
+          <span className="flex h-6 w-6 items-center justify-center rounded-full bg-brown font-mono text-[10px] text-bg group-hover:bg-accent group-focus-visible:bg-accent">
+            {i + 1}
+          </span>
+          <span className="hidden font-mono text-xs text-muted group-hover:text-text md:block">{p.title}</span>
         </Link>
       ))}
     </div>
   )
+
 }

@@ -36,3 +36,8 @@ Done: lifetime commits, GitHub and LeetCode calendars
 Files: scripts/fetch-stats.mjs, src/pages/code/, src/data/stats.json
 Next: push to GitHub, add STATS_TOKEN secret, Vercel preview
 Open: LinkedIn URL, live URL, project results, certificate images, resume update
+
+## 2026-12-23 (end of day)
+Done: all pages built; code pushed to GitHub
+Next: docs/ROADMAP.md, starting with task 1
+Open: STATS_TOKEN secret and first Update stats run, Vercel preview check, move to the old domain
