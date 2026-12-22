@@ -12,3 +12,27 @@ Done: home page (particle name, featured work, contact strip), projects page (ma
 Files: src/pages/home/, src/pages/projects/, src/components/ui/Reveal.tsx
 Next: project detail page
 Open: project problem/approach/result text, confirm featured projects, LinkedIn URL, live URL
+
+## 2026-12-23, Account A (project detail)
+Done: project detail page; approach text for 3 featured projects. Account A's pages are built.
+Files: src/pages/project-detail/, src/data/projects.ts
+Next: about, code, skills, contact (Account B), then SEO check and Vercel preview
+Open: problem and measured result for each project, LinkedIn URL, live URL, LeetCode username
+
+## 2026-12-23, Account B work (skills)
+Done: skills page with related-project highlighting
+Files: src/pages/skills/
+Next: contact page, then code page (needs LeetCode username)
+Open: LeetCode username, certificate images
+
+## 2026-12-23, Account B work (contact)
+Done: contact page with command card and copy-email button
+Files: src/pages/contact/
+Next: code page
+Open: LeetCode username, confirm LinkedIn URL
+
+## 2026-12-23 (code page update)
+Done: lifetime commits, GitHub and LeetCode calendars
+Files: scripts/fetch-stats.mjs, src/pages/code/, src/data/stats.json
+Next: push to GitHub, add STATS_TOKEN secret, Vercel preview
+Open: LinkedIn URL, live URL, project results, certificate images, resume update
