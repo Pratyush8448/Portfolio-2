@@ -22,7 +22,7 @@ const ribbon = skillGroups.filter((g) => g.name === 'AI' || g.name === 'ML').fla
 export default function Home() {
   return (
     <>
-      <section className="relative isolate -mt-24 grid min-h-[calc(100svh-3.5rem)] items-center gap-12 py-12 lg:-mt-40 lg:grid-cols-[1.4fr_1fr]">
+      <section className="relative isolate -mt-24 grid min-h-[calc(100svh-3.5rem)] items-center gap-12 py-12 lg:-mt-40 lg:grid-cols-[1.1fr_1fr]">
         <div aria-hidden="true" className="dot-grid absolute inset-0 -z-20" />
         <div className="flex flex-col gap-8">
           <p className="w-fit rounded-full border border-hairline bg-surface px-4 py-1 font-mono text-xs text-brown">{profile.location}</p>
