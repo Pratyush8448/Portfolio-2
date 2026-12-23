@@ -90,6 +90,6 @@ export default function Portrait() {
   return (
     <canvas ref={ref} role="img" aria-label="Portrait of Pratyush made of dots"
       onClick={() => { played = false; setRun((n) => n + 1) }}
-      className="mx-auto aspect-[760/875] w-full max-w-[420px] cursor-pointer" />
+      className="mx-auto aspect-[755/780] w-full max-w-[500px] cursor-pointer" />
   )
 }
