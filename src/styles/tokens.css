@@ -45,3 +45,14 @@ body { background: var(--bg); color: var(--text); font-family: var(--font-sans);
 .marquee:hover { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee { animation: none; } }
+
+
+/* Theme switch: the old page sinks back while the new one bursts out of the toggle */
+::view-transition { background: #000; }
+::view-transition-old(root) { animation: theme-sink .9s cubic-bezier(.22,1,.36,1) both; mix-blend-mode: normal; }
+::view-transition-new(root) { animation: theme-burst .9s cubic-bezier(.65,0,.35,1) both; mix-blend-mode: normal; }
+@keyframes theme-sink { to { transform: scale(.92); filter: blur(8px) brightness(.6); } }
+@keyframes theme-burst {
+  from { clip-path: circle(0 at var(--vt-x) var(--vt-y)); }
+  to { clip-path: circle(var(--vt-r) at var(--vt-x) var(--vt-y)); }
+}
