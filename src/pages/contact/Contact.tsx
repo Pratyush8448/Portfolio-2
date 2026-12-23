@@ -1,49 +1,59 @@
 import { useState } from 'react'
 import PageTitle from '../../components/ui/PageTitle'
+import Reveal from '../../components/ui/Reveal'
 import { profile } from '../../data/profile'
+import WaveEmail from './WaveEmail'
 
-const rows = [
-  { command: 'email', label: profile.email, href: `mailto:${profile.email}` },
-  { command: 'github', label: 'Pratyush8448', href: profile.github },
-  { command: 'linkedin', label: 'LinkedIn profile', href: profile.linkedin },
-  { command: 'resume', label: 'View resume', href: profile.resume },
+const links = [
+  { label: 'GitHub', detail: 'Pratyush8448', href: profile.github },
+  { label: 'LinkedIn', detail: 'Connect with me', href: profile.linkedin },
+  { label: 'Resume', detail: 'View online', href: profile.resume },
 ]
 
 export default function Contact() {
-  const [status, setStatus] = useState('Copy email')
+  const [status, setStatus] = useState('Click the email to copy')
 
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(profile.email)
-      setStatus('Copied')
+      setStatus('Copied to clipboard ✓')
     } catch {
-      setStatus('Copy failed')
+      setStatus('Copy failed, use the mail link')
     }
-    setTimeout(() => setStatus('Copy email'), 2000)
+    setTimeout(() => setStatus('Click the email to copy'), 2000)
   }
 
   return (
     <>
-      <PageTitle intro="Email, GitHub, LinkedIn and resume.">Let's talk</PageTitle>
+      <PageTitle intro="Have an idea, a role or a question? Write to me.">Let's talk</PageTitle>
 
-      <div className="mt-16 max-w-2xl rounded-2xl border border-hairline bg-surface p-6 font-mono text-sm md:p-8">
-        <p className="text-muted">$ contact --list</p>
-        <ul className="mt-4 divide-y divide-hairline">
-          {rows.map((row) => (
-            <li key={row.command}>
-              <a href={row.href} target="_blank" rel="noreferrer"
-                className="flex flex-col gap-1 py-4 hover:text-accent md:flex-row md:gap-8">
-                <span className="w-24 text-brown">{row.command}</span>
-                <span className="break-all">{row.label}</span>
+      <section className="mt-24 lg:mt-32">
+        <WaveEmail email={profile.email} onClick={copy} />
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-hairline pt-6">
+          <p aria-live="polite" className="font-mono text-xs text-brown">{status}</p>
+          <a href={`mailto:${profile.email}`} className="rounded-full bg-accent px-6 py-3 font-semibold text-on-accent transition duration-300 hover:-translate-y-1 motion-reduce:transform-none">
+            Open mail app
+          </a>
+        </div>
+      </section>
+
+      <ul className="mt-24 border-t border-hairline lg:mt-32">
+        {links.map((link) => (
+          <li key={link.label} className="border-b border-hairline">
+            <Reveal>
+              <a href={link.href} target="_blank" rel="noreferrer"
+                className="group relative flex items-center justify-between gap-4 overflow-hidden px-2 py-8 md:px-6">
+                <span aria-hidden="true" className="absolute inset-0 origin-bottom scale-y-0 bg-accent transition-transform duration-500 group-hover:scale-y-100 group-focus-visible:scale-y-100 motion-reduce:transition-none" />
+                <span className="relative text-3xl font-semibold tracking-tight group-hover:text-on-accent group-focus-visible:text-on-accent md:text-5xl">{link.label}</span>
+                <span className="relative flex items-center gap-4 font-mono text-xs text-muted group-hover:text-on-accent group-focus-visible:text-on-accent">
+                  {link.detail}
+                  <span className="text-2xl transition-transform duration-500 group-hover:rotate-45 motion-reduce:transform-none">↗</span>
+                </span>
               </a>
-            </li>
-          ))}
-        </ul>
-        <button onClick={copy} aria-live="polite"
-          className="mt-6 rounded-full bg-accent px-6 py-3 font-sans font-semibold text-on-accent">
-          {status}
-        </button>
-      </div>
+            </Reveal>
+          </li>
+        ))}
+      </ul>
     </>
   )
 }
