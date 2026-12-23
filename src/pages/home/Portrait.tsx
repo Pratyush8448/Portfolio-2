@@ -72,7 +72,7 @@ export default function Portrait() {
       }
       const start = performance.now()
       const tick = (now: number) => {
-        t = Math.min(Math.max((now - start) / 2200, 0), 1)
+        t = Math.min(Math.max((now - start) / 3000, 0), 1)
         draw()
         if (t < 1) frame = requestAnimationFrame(tick)
         else played = true

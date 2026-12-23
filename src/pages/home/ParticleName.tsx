@@ -84,7 +84,7 @@ export default function ParticleName() {
       const start = performance.now()
 
       const tick = (now: number) => {
-        const t = Math.min(Math.max((now - start) / 2200, 0), 1)
+        const t = Math.min(Math.max((now - start) / 3000, 0), 1)
         let sum = 0
         ctx.clearRect(-PAD, -PAD, width + PAD * 2, height + PAD * 2)
         for (const d of dots) {
