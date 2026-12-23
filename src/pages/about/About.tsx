@@ -1,3 +1,5 @@
+import GlowCard from '../../components/ui/GlowCard'
+import PageTitle from '../../components/ui/PageTitle'
 import Reveal from '../../components/ui/Reveal'
 import { certificates, education, experience, profile } from '../../data/profile'
 import TrainingCurve from './TrainingCurve'
@@ -8,7 +10,7 @@ const timeline = [...education, ...experience].sort((a, b) => year(a.period) - y
 export default function About() {
   return (
     <>
-      <h1 className="text-4xl font-semibold tracking-tight md:text-6xl">{profile.tagline}.</h1>
+      <PageTitle intro="Education, internships and certificates.">{`${profile.tagline}.`}</PageTitle>
 
       <div className="mt-16 grid gap-8 md:grid-cols-2">
         <p>{profile.about}</p>
@@ -39,10 +41,10 @@ export default function About() {
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {certificates.map((c) => (
             <Reveal key={c.title}>
-              <div className="h-full rounded-2xl border border-hairline bg-surface p-6">
-                <h3 className="font-semibold">{c.title}</h3>
-                <p className="mt-2 text-muted">{c.issuer} · {c.period}</p>
-              </div>
+              <GlowCard className="p-6">
+                <h3 className="relative font-semibold">{c.title}</h3>
+                <p className="relative mt-2 text-muted">{c.issuer} · {c.period}</p>
+              </GlowCard>
             </Reveal>
           ))}
         </div>

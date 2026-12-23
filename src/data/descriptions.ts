@@ -1,0 +1,13 @@
+export const descriptions: Record<string, string> = {
+  'data-analyst-agent': 'An AI-powered automation agent that performs data analysis through natural language queries. It integrates Large Language Models with Python and FastAPI to interpret requests, process datasets and generate summaries, trends and visualizations. It was tested through Postman and deployed on Render, automating analyst workflows end to end to reduce manual effort and speed up data-driven decisions.',
+  'virtual-teaching-assistant': "A RAG based virtual Teaching Assistant API for IIT Madras' Tools in Data Science course, built on scraped course content and Discourse discussions. It answers text and image queries and returns structured JSON responses with relevant reference links.",
+  'comment-category-prediction': 'An NLP-based multi-class text classification system that categorizes online comments. It uses extensive preprocessing, TF-IDF word and character features, metadata extraction, feature scaling and LightGBM to handle large-scale text. Performance on imbalanced classes was optimized with class balancing, hyperparameter tuning and macro F1 evaluation.',
+  'qsar-fish-toxicity': 'A QSAR-based regression model that predicts fish toxicity (LC50) from molecular descriptors. The work covers preprocessing, outlier handling, statistical testing and several models with hyperparameter tuning to evaluate and improve predictive performance.',
+  'flight-price-prediction': 'A regression model that predicts flight ticket prices from features such as airline, route, duration and days left, using preprocessing, feature engineering and model tuning on Kaggle data.',
+  'eatery-rating-prediction': 'A model that predicts customer ratings for eateries from store name, category, location, review text and rating count, using preprocessing, NLP and machine learning.',
+  'customer-exit-prediction': 'A customer churn model that predicts exit behaviour from country, gender, credit score, age, account balance and activity status, using preprocessing, feature engineering and machine learning.',
+  'placement-portal': 'A full-stack placement management platform for students, recruiters and administrators, with authentication, application tracking, job postings and role-based dashboards.',
+  'portfolio-website': 'A portfolio website built with React, Tailwind CSS, Framer Motion and Lottie.',
+  'codepipeline-terraform': 'AWS CodePipeline, CodeBuild and CodeDeploy provisioned with IAM roles and S3, with modules tested using Terratest.',
+  'devsecops-github-actions': 'Automated CI/CD with GitHub Actions, tfsec and Trivy scans, and Sealed Secrets integration for secure Kubernetes deployments.',
+}

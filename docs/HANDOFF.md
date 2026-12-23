@@ -41,3 +41,13 @@ Open: LinkedIn URL, live URL, project results, certificate images, resume update
 Done: all pages built; code pushed to GitHub
 Next: docs/ROADMAP.md, starting with task 1
 Open: STATS_TOKEN secret and first Update stats run, Vercel preview check, move to the old domain
+
+## 2026-12-23 (late night)
+Done: about page, new nav, better heatmaps and name animation, dot portrait, project map on phones
+Next: ROADMAP task 1 (overall UI)
+Open: phone project map design, STATS_TOKEN secret check
+
+## 2026-12-23 (UI polish)
+Done: glow cards on home, animated page headings, footer
+Next: glow cards on projects, about and skills pages
+Open: phone project map design

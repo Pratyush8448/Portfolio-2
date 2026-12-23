@@ -1,7 +1,7 @@
 import { Link, useParams } from 'react-router'
 import PageTitle from '../../components/ui/PageTitle'
 import { projects } from '../../data/projects'
-
+import { descriptions } from '../../data/descriptions'
 export default function ProjectDetail() {
   const { slug } = useParams()
   const project = projects.find((p) => p.slug === slug)
@@ -15,11 +15,11 @@ export default function ProjectDetail() {
     )
   }
 
-  const sections = [
-    ['Problem', project.problem],
-    ['Approach', project.approach],
-    ['Result', project.result],
-  ].filter(([, text]) => text)
+ const sections = [
+  ['Overview', descriptions[project.slug]],
+  ['Problem', project.problem],
+  ['Result', project.result],
+].filter(([, text]) => text)
 
   return (
     <article className="mx-auto max-w-2xl">

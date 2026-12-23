@@ -12,7 +12,7 @@ const { leetcode, github } = data as unknown as Stats
 export default function Code() {
   return (
     <>
-      <PageTitle>Code</PageTitle>
+      <PageTitle intro="Problems solved and commits pushed.">Code</PageTitle>
 
       <div className="mt-16 grid gap-8 md:grid-cols-2">
         <div>

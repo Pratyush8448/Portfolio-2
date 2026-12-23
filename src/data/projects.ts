@@ -36,7 +36,7 @@ export const projects: Project[] = [
     summary: 'A customer churn prediction model using country, gender, credit score, age, balance, and activity.',
     tech: ['Python', 'Scikit-learn', 'XGBoost', 'EDA', 'OneHotEncoding', 'GridSearchCV', 'Model Evaluation'],
     code: kaggle + '02' },
-  { slug: 'placement-portal', title: 'Institute Placement Portal', category: 'web',
+  { slug: 'placement-portal', title: 'Institute Placement Portal', category: 'web', featured: true,
     summary: 'A full-stack placement management platform for students, recruiters, and administrators.',
     tech: ['Python', 'Flask', 'SQLAlchemy', 'Jinja2', 'Bootstrap', 'JavaScript', 'SQLite', 'Flask-Login'],
     code: gh + 'Production_Placement_Portal.git', demo: 'https://placement-portal-vh3k.onrender.com',

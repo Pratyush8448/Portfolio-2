@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import PageTitle from '../../components/ui/PageTitle'
 import { profile } from '../../data/profile'
 
 const rows = [
@@ -23,7 +24,7 @@ export default function Contact() {
 
   return (
     <>
-      <h1 className="text-5xl font-semibold tracking-tight md:text-8xl">Let's talk</h1>
+      <PageTitle intro="Email, GitHub, LinkedIn and resume.">Let's talk</PageTitle>
 
       <div className="mt-16 max-w-2xl rounded-2xl border border-hairline bg-surface p-6 font-mono text-sm md:p-8">
         <p className="text-muted">$ contact --list</p>

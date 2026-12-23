@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
+import { AnimatePresence, motion } from 'framer-motion'
 import PageTitle from '../../components/ui/PageTitle'
+import Reveal from '../../components/ui/Reveal'
 import { projects } from '../../data/projects'
 import { skillGroups } from '../../data/skills'
 
@@ -9,46 +11,58 @@ const projectsUsing = (skill: string) =>
   projects.filter((p) => p.tech.some((t) => key(t) === key(skill)))
 
 export default function Skills() {
-  const [selected, setSelected] = useState<string | null>(null)
-  const related = selected ? projectsUsing(selected) : []
+  const [selected, setSelected] = useState('Python')
+  const [hovering, setHovering] = useState(false)
+  const related = projectsUsing(selected)
 
   return (
     <>
-      <PageTitle>Skills</PageTitle>
+      <PageTitle intro="Tools I work with, linked to the projects that use them.">Skills</PageTitle>
 
-      <div aria-live="polite" className="sticky top-14 z-[5] mt-8 min-h-28 border-b border-hairline bg-bg py-4">
-        <p className="font-mono text-sm text-brown">
-          {selected ? `Projects using ${selected}` : 'Hover or tap a skill'}
-        </p>
-        <div className="mt-2 flex flex-wrap gap-x-6 gap-y-2">
-          {related.map((p) => (
-            <Link key={p.slug} to={`/projects/${p.slug}`} className="hover:text-accent">{p.title}</Link>
+      <div className="mt-16 grid gap-8 lg:grid-cols-[2fr_1fr]">
+        <div onMouseLeave={() => setHovering(false)}>
+          {skillGroups.map((group, i) => (
+            <Reveal key={group.name}>
+              <section className="border-t border-hairline py-8">
+                <h2 className="flex items-baseline gap-3 text-2xl font-semibold">
+                  <span className="font-mono text-xs text-brown">0{i + 1}</span>{group.name}
+                </h2>
+                <ul className="mt-6 flex flex-wrap gap-3">
+                  {group.skills.map((skill) => {
+                    const active = selected === skill
+                    const choose = () => { setSelected(skill); setHovering(true) }
+                    return (
+                      <li key={skill}>
+                        <button onMouseEnter={choose} onFocus={choose} onClick={choose} aria-pressed={active}
+                          className={`flex items-center gap-2 rounded-2xl border px-4 py-3 transition duration-300 hover:-translate-y-1 motion-reduce:hover:translate-y-0 ${active ? 'border-accent bg-accent text-on-accent' : 'border-hairline bg-surface'} ${hovering && !active ? 'opacity-40' : ''}`}>
+                          {skill}
+                        </button>
+                      </li>
+                    )
+                  })}
+                </ul>
+              </section>
+            </Reveal>
           ))}
-          {selected && related.length === 0 && <span className="text-muted">None listed yet</span>}
         </div>
-      </div>
 
-      <div className="mt-8 grid gap-8 md:grid-cols-5">
-        {skillGroups.map((group) => (
-          <section key={group.name}>
-            <h2 className="text-xl font-semibold">{group.name}</h2>
-            <ul className="mt-4 flex flex-wrap gap-2 md:flex-col md:items-start">
-              {group.skills.map((skill) => (
-                <li key={skill}>
-                  <button
-                    onMouseEnter={() => setSelected(skill)}
-                    onFocus={() => setSelected(skill)}
-                    onClick={() => setSelected(skill)}
-                    aria-pressed={selected === skill}
-                    className={`rounded-full border px-4 py-1 text-left text-sm ${selected === skill ? 'border-accent text-accent' : 'border-hairline text-muted'}`}
-                  >
-                    {skill}
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))}
+        <aside aria-live="polite" className="sticky bottom-3 max-h-[40svh] self-end overflow-y-auto rounded-2xl border border-hairline bg-surface p-6 lg:top-20 lg:max-h-[75svh] lg:self-start">
+          <AnimatePresence mode="wait">
+            <motion.div key={selected} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
+              <p className="text-3xl font-semibold text-accent">{selected}</p>
+              <p className="mt-1 font-mono text-xs text-brown">
+                {related.length} {related.length === 1 ? 'project' : 'projects'}
+              </p>
+              <ul className="mt-4 divide-y divide-hairline">
+                {related.map((p) => (
+                  <li key={p.slug}>
+                    <Link to={`/projects/${p.slug}`} className="block py-3 hover:text-accent">{p.title} →</Link>
+                  </li>
+                ))}
+              </ul>
+            </motion.div>
+          </AnimatePresence>
+        </aside>
       </div>
     </>
   )
