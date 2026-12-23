@@ -1,23 +1,23 @@
-# Next round: polish
+# Roadmap
 
-Goal: keep the current theme and make the site better looking and more memorable, with stronger animation.
+## Done (2026-12-24, confirm after pasting)
+- About layout and timeline
+- Contact page
+- Longer project overviews
+- Skills hover fix
+- Theme transition
 
-## Tasks, in order
-1. **Overall UI:** better spacing, type, cards and hover states on every page.
-2. **Responsive:** check 360px phone, tablet, laptop and wide screens; fix overflow and tap sizes.
-3. **Name animation:** make the particle intro cooler (keep it skippable).
-4. **Mobile navigation:** replace the plain menu with something cooler.
-5. **About page:** improve layout and timeline.
-6. **Project detail pages:** add much more detail about each project.
-7. **Skills page:** better design and interaction.
-8. **Contact page:** make it more striking.
-- **Project map:** design a phone-friendly graph that looks as good as the original desktop one.
+
+
+## Next round: stand out as an AI/ML engineer (ideas, not decided)
+- "Ask my portfolio": RAG chat that answers from site content, with sources (src/features/rag/)
+- Live in-browser demo of the comment classifier
+- Model cards on ML project pages: data, baseline, metric, limits
+- Architecture diagrams that show the RAG and agent pipelines
+- Embedding map with real text embeddings instead of shared tech
 
 ## Keep
 - Existing colors and theme
 - Reduced-motion support, keyboard access, fast loading, prerendering and SEO
 - One signature animation per screen
-
-## Needed from me
-- For each project: problem, approach, result (real numbers), screenshots or demo video
-- Certificate images, confirmed LinkedIn and live URL, updated resume
+- No invented metrics; no API keys in client code

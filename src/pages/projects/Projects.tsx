@@ -3,6 +3,7 @@ import { Link } from 'react-router'
 import GlowCard from '../../components/ui/GlowCard'
 import PageTitle from '../../components/ui/PageTitle'
 import { projects } from '../../data/projects'
+import CurrentlyBuilding from './CurrentlyBuilding'
 import EmbeddingMap from './EmbeddingMap'
 
 export default function Projects() {
@@ -23,7 +24,7 @@ export default function Projects() {
       {view === 'map' && (
         <div className="mt-8">
           <EmbeddingMap />
-          <p className="mt-4 font-mono text-sm text-muted">Projects that share more tech sit closer together.</p>
+          <p className="mt-4 font-mono text-sm text-muted">Projects that share similar tech sit closer together.</p>
         </div>
       )}
 
@@ -40,6 +41,8 @@ export default function Projects() {
           </li>
         ))}
       </ul>
+
+      <CurrentlyBuilding />
     </>
   )
 }
