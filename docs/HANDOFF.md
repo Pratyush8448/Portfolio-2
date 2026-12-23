@@ -1,53 +1,32 @@
-# Handoff
+# Handoff (last updated 2026-12-23)
 
-## 2026-12-23, Account A
-Done: base (setup, tokens, theme, nav, types, data, routes, prerender); build passes
-Next: home page on branch page/home
-Open: LinkedIn URL, live URL, LeetCode username, featured projects, project results,
-resume update, old site's paths for redirects, light hairline color, Vercel preview
+## Project
+- Repo: https://github.com/Pratyush8448/Portfolio-2 (branch `main`)
+- I copy-paste code into VS Code. Keep explanations short.
 
+## Done
+- Base: setup, tokens, dark default + light toggle, types, data, routes, prerender, sitemap
+- Home: particle name with loss bar, dot portrait, location tag, dot grid, stats strip,
+  skills ribbon, featured cards, contact section (3s intro)
+- Projects: map + list with glow cards; detail pages with overview (`src/data/descriptions.ts`)
+- Code: LeetCode (`pratyush_00`), lifetime GitHub commits, two heatmaps, daily Action
+- Skills: category rows, chips and related-project panel
+- About: timeline curve, glow certificate cards. Contact: command card
+- Layout: floating nav, animated mobile menu, footer, animated page headings
 
-## 2026-12-23, Account A (home, projects)
-Done: home page (particle name, featured work, contact strip), projects page (map + list), Reveal component
-Files: src/pages/home/, src/pages/projects/, src/components/ui/Reveal.tsx
-Next: project detail page
-Open: project problem/approach/result text, confirm featured projects, LinkedIn URL, live URL
+## To check
+- Last changes pushed, and `npm run typecheck && npm run build` passes
+- `.github/workflows/stats.yml` is in the repo, `STATS_TOKEN` secret added, Action run once
+- Vercel preview on phone and laptop, both themes
 
-## 2026-12-23, Account A (project detail)
-Done: project detail page; approach text for 3 featured projects. Account A's pages are built.
-Files: src/pages/project-detail/, src/data/projects.ts
-Next: about, code, skills, contact (Account B), then SEO check and Vercel preview
-Open: problem and measured result for each project, LinkedIn URL, live URL, LeetCode username
+## Next (see ROADMAP.md)
+1. Responsive check on all screen sizes
+2. Phone project map redesign (current numbered version not liked)
+3. More project detail: problem, measured results, screenshots
+4. Contact page and name animation polish
+5. SEO check, then move to the old domain
+- Optional: sound toggle, off by default
 
-## 2026-12-23, Account B work (skills)
-Done: skills page with related-project highlighting
-Files: src/pages/skills/
-Next: contact page, then code page (needs LeetCode username)
-Open: LeetCode username, certificate images
-
-## 2026-12-23, Account B work (contact)
-Done: contact page with command card and copy-email button
-Files: src/pages/contact/
-Next: code page
-Open: LeetCode username, confirm LinkedIn URL
-
-## 2026-12-23 (code page update)
-Done: lifetime commits, GitHub and LeetCode calendars
-Files: scripts/fetch-stats.mjs, src/pages/code/, src/data/stats.json
-Next: push to GitHub, add STATS_TOKEN secret, Vercel preview
-Open: LinkedIn URL, live URL, project results, certificate images, resume update
-
-## 2026-12-23 (end of day)
-Done: all pages built; code pushed to GitHub
-Next: docs/ROADMAP.md, starting with task 1
-Open: STATS_TOKEN secret and first Update stats run, Vercel preview check, move to the old domain
-
-## 2026-12-23 (late night)
-Done: about page, new nav, better heatmaps and name animation, dot portrait, project map on phones
-Next: ROADMAP task 1 (overall UI)
-Open: phone project map design, STATS_TOKEN secret check
-
-## 2026-12-23 (UI polish)
-Done: glow cards on home, animated page headings, footer
-Next: glow cards on projects, about and skills pages
-Open: phone project map design
+## Needed from me
+Project problems and results, certificate images, LinkedIn URL, live URL, updated resume,
+old site's paths for redirects
