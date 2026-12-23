@@ -26,7 +26,7 @@ export const projects: Project[] = [
     code: gh + 'Pratyush8448-QSAR_FISH_TOXICITY-ANALYSIS.git' },
   { slug: 'flight-price-prediction', title: 'Flight Price Prediction', category: 'ml',
     summary: 'A regression model to predict flight ticket prices using airline, route, duration, and days left.',
-    tech: ['Python', 'Scikit-learn', 'RandomForest', 'EDA', 'OneHotEncoding', 'GridSearchCV', 'Model Evaluation'],
+    tech: ['Python', 'Scikit-learn','Matplotlib','RandomForest', 'EDA', 'OneHotEncoding', 'GridSearchCV', 'Model Evaluation'],
     code: kaggle + '1' },
   { slug: 'eatery-rating-prediction', title: 'Eatery Rating Prediction', category: 'ml',
     summary: 'A model to predict eatery ratings from store name, category, location, review text, and rating count.',
@@ -53,4 +53,12 @@ export const projects: Project[] = [
     summary: 'Automated CI/CD with tfsec, Trivy scans, and Sealed Secrets for secure Kubernetes deployments.',
     tech: ['GitHub Actions', 'tfsec', 'Trivy', 'Kubernetes', 'Sealed Secrets'],
     code: gh + 'Devops_Task-02.git' },
+    {
+    slug: 'fynix-personal-finance',
+    title: 'Fynix - Expense Tracker System',
+    category: 'web',
+    summary: 'A comprehensive personal finance management platform built with Flask, featuring monthly financial planning, expense tracking, category-wise budgeting, savings management, budget alerts, and financial analytics with future AI-powered insights.',
+    tech: ['Python', 'Flask', 'SQLAlchemy', 'SQLite', 'Alembic', 'Flask-Login', 'Flask-WTF', 'Jinja2', 'Bootstrap 5', 'JavaScript'],
+    code: gh + 'Finyx--An-Expense-Tracker.git'
+},
 ]

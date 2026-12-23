@@ -15,8 +15,9 @@ export default function ProjectDetail() {
     )
   }
 
- const sections = [
-  ['Overview', descriptions[project.slug]],
+  const description = descriptions[project.slug]
+
+  const sections = [
   ['Problem', project.problem],
   ['Result', project.result],
 ].filter(([, text]) => text)
@@ -33,6 +34,25 @@ export default function ProjectDetail() {
         )}
         <a href={project.code} target="_blank" rel="noreferrer" className="rounded-full border border-hairline px-6 py-3">View code</a>
       </div>
+
+      {description && (
+        <>
+          <section className="mt-16">
+            <h2 className="text-2xl font-semibold">Overview</h2>
+            <p className="mt-4">{description.overview}</p>
+          </section>
+          <section className="mt-12">
+            <h2 className="text-2xl font-semibold">Highlights</h2>
+            <ul className="mt-4 divide-y divide-hairline border-y border-hairline">
+              {description.highlights.map((point) => (
+                <li key={point} className="flex gap-4 py-3">
+                  <span aria-hidden="true" className="text-accent">→</span>{point}
+                </li>
+              ))}
+            </ul>
+          </section>
+        </>
+      )}
 
       {sections.map(([heading, text]) => (
         <section key={heading} className="mt-16">
