@@ -1,25 +1,31 @@
 name: Update stats
+
 on:
   schedule:
     - cron: '30 0 * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   stats:
     runs-on: ubuntu-latest
     steps:
-          - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
         with:
           ref: main
           fetch-depth: 0
+
       - uses: actions/setup-node@v5
         with:
           node-version: 22
           package-manager-cache: false
+
       - run: node scripts/fetch-stats.mjs
         env:
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+
       - run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
