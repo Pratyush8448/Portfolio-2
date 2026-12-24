@@ -2,7 +2,7 @@ import { profile } from './profile'
 import { projects } from './projects'
 
 // TODO(pratyush): confirm live URL (also in index.html and public/robots.txt)
-export const siteUrl = 'https://nishank-portfolio.vercel.app'
+export const siteUrl = 'https://pratyush-pulak-nishank.vercel.app'
 
 export const routes = ['/', '/about', '/projects', '/code', '/skills', '/contact',
   ...projects.map((p) => `/projects/${p.slug}`)]
