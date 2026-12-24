@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "total": 231,
+    "total": 232,
     "easy": 126,
-    "medium": 92,
+    "medium": 93,
     "hard": 13,
     "weeks": [
       [
@@ -1580,11 +1580,15 @@
         },
         {
           "date": "2026-12-23",
+          "count": 1
+        },
+        {
+          "date": "2026-12-24",
           "count": 0
         }
       ]
     ],
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "github": {
     "commits": 284,
