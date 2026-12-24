@@ -1591,8 +1591,8 @@
     "updated": "2026-12-24"
   },
   "github": {
-    "commits": 284,
-    "total": 122,
+    "commits": 315,
+    "total": 154,
     "weeks": [
       [
         {
@@ -2527,7 +2527,7 @@
       [
         {
           "date": "2026-07-26",
-          "count": 0
+          "count": 4
         },
         {
           "date": "2026-07-27",
@@ -2539,7 +2539,7 @@
         },
         {
           "date": "2026-07-29",
-          "count": 0
+          "count": 2
         },
         {
           "date": "2026-07-30",
@@ -2547,11 +2547,11 @@
         },
         {
           "date": "2026-07-31",
-          "count": 0
+          "count": 5
         },
         {
           "date": "2026-08-01",
-          "count": 0
+          "count": 1
         }
       ],
       [
@@ -2561,7 +2561,7 @@
         },
         {
           "date": "2026-08-03",
-          "count": 0
+          "count": 2
         },
         {
           "date": "2026-08-04",
@@ -2573,7 +2573,7 @@
         },
         {
           "date": "2026-08-06",
-          "count": 0
+          "count": 1
         },
         {
           "date": "2026-08-07",
@@ -3169,7 +3169,11 @@
         },
         {
           "date": "2026-12-23",
-          "count": 4
+          "count": 12
+        },
+        {
+          "date": "2026-12-24",
+          "count": 9
         }
       ]
     ],
@@ -3179,22 +3183,22 @@
         "url": "https://github.com/Pratyush8448/Portfolio-2"
       },
       {
+        "name": "resume",
+        "url": "https://github.com/Pratyush8448/resume"
+      },
+      {
+        "name": "Finyx--An-Expense-Tracker",
+        "url": "https://github.com/Pratyush8448/Finyx--An-Expense-Tracker"
+      },
+      {
         "name": "nishank_portfolio",
         "url": "https://github.com/Pratyush8448/nishank_portfolio"
       },
       {
         "name": "Pratyush8448",
         "url": "https://github.com/Pratyush8448/Pratyush8448"
-      },
-      {
-        "name": "Devops_Task-02",
-        "url": "https://github.com/Pratyush8448/Devops_Task-02"
-      },
-      {
-        "name": "Data_Analysist",
-        "url": "https://github.com/Pratyush8448/Data_Analysist"
       }
     ],
-    "updated": "2026-12-22"
+    "updated": "2026-12-24"
   }
 }
