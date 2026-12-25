@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "total": 232,
+    "total": 234,
     "easy": 126,
-    "medium": 93,
+    "medium": 95,
     "hard": 13,
     "weeks": [
       [
@@ -1584,11 +1584,15 @@
         },
         {
           "date": "2026-12-24",
+          "count": 8
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
     ],
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   },
   "github": {
     "commits": 315,
@@ -3174,6 +3178,10 @@
         {
           "date": "2026-12-24",
           "count": 9
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
         }
       ]
     ],
@@ -3199,6 +3207,6 @@
         "url": "https://github.com/Pratyush8448/Pratyush8448"
       }
     ],
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   }
 }
